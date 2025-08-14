@@ -29,7 +29,6 @@ class ApiClient {
           }
         }
         
-        console.log(`Making ${config.method?.toUpperCase()} request to ${config.url}`);
         return config;
       },
       (error) => {
